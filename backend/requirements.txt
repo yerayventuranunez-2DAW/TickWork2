@@ -1,0 +1,6 @@
+Django~=6.1.1
+djangorestframework~=3.16
+django-cors-headers~=4.9
+django-debug-toolbar~=7.1
+psycopg2-binary~=2.9.10
+Faker>=30

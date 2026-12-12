@@ -1,0 +1,21 @@
+# Secretos
+.env
+
+# Python / Django
+__pycache__/
+*.pyc
+myvenv/
+backend/myvenv/
+.venv/
+venv/
+db.sqlite3
+backend/static/
+
+# Node (para el frontend)
+node_modules/
+dist/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
