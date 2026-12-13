@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block cabecera %}<h1>Buscar usuarios</h1>{% endblock %}
+
+{% block contenido %}
+    <form method="get">
+        {{ formulario.as_p }}
+        <button type="submit">Buscar</button>
+    </form>
+{% endblock %}

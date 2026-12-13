@@ -1,16 +1,16 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Inicio</title>
-</head>
-<body>
-    <h1>Bienvenido a nuestra aplicación</h1>
-
-    <nav>
-        <ul>
-           
-        </ul>
-    </nav>
-</body>
-</html>
+{% extends "base.html" %}
+ 
+{% block cabecera %}
+    <h1>Bienvenido a TickWork</h1>
+{% endblock %}
+ 
+{% block contenido %}
+    <p>Aplicación de control de fichajes.</p>
+    <ul>
+        <li><a href="{% url 'lista_usuarios' %}">Ver usuarios</a></li>
+        <li><a href="{% url 'lista_centros' %}">Ver centro</a></li>
+        <li><a href="{% url 'lista_empresas' %}">Ver empresas</a></li>
+        <li><a href="{% url 'lista_beacons' %}">Ver beacons</a></li>
+    </ul>
+{% endblock %}
+ 

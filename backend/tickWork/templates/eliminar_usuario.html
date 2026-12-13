@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block cabecera %}<h1>Eliminar usuario</h1>{% endblock %}
+
+{% block contenido %}
+    <p>¿Seguro que quieres eliminar a {{ usuario }}?</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ formulario.as_p }}
+        <button type="submit">Eliminar</button>
+        <a href="{% url 'lista_usuarios' %}">Cancelar</a>
+    </form>
+{% endblock %}

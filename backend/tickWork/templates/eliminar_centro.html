@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+ 
+{% block cabecera %}<h1>Eliminar centro de trabajo</h1>{% endblock %}
+ 
+{% block contenido %}
+    <p>¿Seguro que quieres eliminar el centro {{ centro }}?</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ formulario.as_p }}
+        <button type="submit">Eliminar</button>
+        <a href="{% url 'lista_centros' %}">Cancelar</a>
+    </form>
+{% endblock %}
+ 

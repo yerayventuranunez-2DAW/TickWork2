@@ -1,0 +1,21 @@
+<nav>
+    <a href="{% url 'index' %}">Inicio</a> |
+    <a href="{% url 'lista_usuarios' %}">Usuarios</a> |
+    <a href="{% url 'crear_usuario' %}">Crear usuario</a>
+    <a href="{% url 'buscar_usuarios' %}">Buscar</a>
+    <br>
+    <a href="{% url 'lista_centros' %}">Centros</a> |
+    <a href="{% url 'crear_centro' %}">Crear centro</a>
+    <a href="{% url 'buscar_centros' %}">Buscar</a>
+    <br>
+    <li><a href="{% url 'lista_empresas' %}">Empresas</a></li>
+    <li><a href="{% url 'crear_empresa' %}">Nueva empresa</a></li>
+    <li><a href="{% url 'editar_empresa' 1%}">Actualiza Empresa</a></li>
+    <li><a href="{% url 'eliminar_empresas' %}">Eliminar empresa</a></li>
+    <br>
+    <li><a href="{% url 'lista_beacons' %}">Beacons</a></li>
+    <li><a href="{% url 'crear_beacon' %}">Nuevo beacon</a></li>
+    <li><a href="{% url 'editar_beacon' 1%}">Actualiza Beacon</a></li>
+    <li><a href="{% url 'eliminar_beacons' %}">Eliminar beacon</a></li>
+</nav>
+ 

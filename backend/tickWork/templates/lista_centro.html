@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+ 
+{% block cabecera %}<h1>Centros de trabajo</h1>{% endblock %}
+ 
+{% block contenido %}
+    <ul>
+    {% for centro in centros %}
+        <li>
+            {{ centro.nombre }} - {{ centro.direccion|default:"Sin dirección" }} ({{ centro.idEmpresa }})
+            <a href="{% url 'actualizar_centro' centro.pk %}">Editar</a>
+            <a href="{% url 'centro_eliminar' centro.pk %}">Eliminar</a>
+        </li>
+    {% empty %}
+        <li>No hay centros de trabajo.</li>
+    {% endfor %}
+    </ul>
+{% endblock %}
+ 

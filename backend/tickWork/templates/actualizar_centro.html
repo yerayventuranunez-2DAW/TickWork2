@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+ 
+{% block cabecera %}<h1>Editar centro de trabajo</h1>{% endblock %}
+ 
+{% block contenido %}
+    <form method="post">
+        {% csrf_token %}
+        {{ formulario.as_p }}
+        <button type="submit">Actualizar</button>
+    </form>
+{% endblock %}
+ 
